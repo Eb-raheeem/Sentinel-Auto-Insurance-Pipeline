@@ -5,11 +5,16 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
+    "awswrangler>=3.16.1",
     "boto3>=1.43.14",
+    "google-api-python-client>=2.196.0",
+    "google-auth>=2.53.0",
     "pandas>=3.0.3",
     "psycopg2-binary>=2.9.12",
     "pyarrow>=24.0.0",
     "python-dotenv>=1.2.2",
     "requests>=2.34.2",
     "s3fs>=0.4.2",
+    "snowflake-connector-python>=4.5.0",
+    "sqlalchemy>=2.0.50",
 ]
